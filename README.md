@@ -6,12 +6,6 @@
 Clinical Research Support Center  
 Jeonbuk National University Hospital
 
-## Education
-
-**M.S.** — Jeonbuk National University
-
-**B.S.** — Chonnam National University
-
 ## Research Interests
 
 Skin Microbiome
